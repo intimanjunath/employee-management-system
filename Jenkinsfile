@@ -10,7 +10,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 // Checkout the code from the repository
-                git url: 'https://github.com/intimanjunath/hr-connect-portal', branch: 'main'
+                git url: 'https://github.com/intimanjunath/employee-management-system', branch: 'main'
             }
         }
 

@@ -1,6 +1,6 @@
-# HR Connect Portal
+# Employee Management System
 
-HR Connect Portal is a full-stack employee management system for HR teams and employees. It combines a Spring Boot backend with a React dashboard so employee records, role-based access, profile workflows, and analytics can be managed from one place.
+Employee Management System is a full-stack HR operations platform for HR teams and employees. It combines a Spring Boot backend with a React dashboard so employee records, role-based access, profile workflows, and analytics can be managed from one place.
 
 ## Features
 
@@ -60,7 +60,7 @@ flowchart TD
 ## Project Structure
 
 ```text
-hr-connect-portal/
+employee-management-system/
 ├── HRportal/
 │   ├── pom.xml
 │   └── src/main/java/com/hrconnect/portal/
@@ -115,4 +115,4 @@ http://localhost:3000
 
 ## Notes
 
-This project is structured as a practical HR operations portal: the backend owns authentication, employee records, persistence, and API rules, while the frontend focuses on dashboards, forms, search, and employee-facing views.
+This project is structured as a practical employee management portal: the backend owns authentication, employee records, persistence, and API rules, while the frontend focuses on dashboards, forms, search, and employee-facing views.

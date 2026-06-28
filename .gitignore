@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+target/
+*.class
+
+# Node / React
+node_modules/
+build/
+dist/
+npm-debug.log*
+
+# Logs
+*.log
